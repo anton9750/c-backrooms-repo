@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/ad9fed1c965ec3a41dd6ae03d5de7d22/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/c8f159b14148a59a4de6389dbaafbccf/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}

@@ -1,0 +1,18 @@
+{
+  "name": "poolrooms-cpp",
+  "version": "1.0.0",
+  "description": "Generates and builds a C++ / OpenGL recreation of the flooded liminal poolrooms corridor, with real-time Gerstner-wave water (planar reflection + refraction + Fresnel).",
+  "private": true,
+  "scripts": {
+    "setup": "node setup.js",
+    "configure": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release",
+    "build": "npm run setup && npm run configure && cmake --build build --config Release",
+    "start": "node ./scripts/run.js",
+    "postinstall": "node setup.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16"
+  }
+}

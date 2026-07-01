@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/glm-populate"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/b929111290439d447f424500bff396d9/glm-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/bfbb6b9750af65dc1f75c76ec471cbce/glm-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/268ae7b5e1c6e121a0a3671cd785eaec/glm-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/268ae7b5e1c6e121a0a3671cd785eaec/glm-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/268ae7b5e1c6e121a0a3671cd785eaec/glm-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/268ae7b5e1c6e121a0a3671cd785eaec/glm-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/268ae7b5e1c6e121a0a3671cd785eaec/glm-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/268ae7b5e1c6e121a0a3671cd785eaec/glm-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/268ae7b5e1c6e121a0a3671cd785eaec/glm-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-subbuild/CMakeFiles/268ae7b5e1c6e121a0a3671cd785eaec/glm-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glm-populate"
+		],
+		"name" : "glm-populate"
+	}
+}

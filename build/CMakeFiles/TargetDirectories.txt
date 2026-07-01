@@ -1,0 +1,14 @@
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/CMakeFiles/poolrooms.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/CMakeFiles/INSTALL.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-build/CMakeFiles/uninstall.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-build/CMakeFiles/INSTALL.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-build/src/CMakeFiles/glfw.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-build/src/CMakeFiles/update_mappings.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-build/src/CMakeFiles/INSTALL.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-build/CMakeFiles/INSTALL.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-build/glm/CMakeFiles/glm.dir
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-build/glm/CMakeFiles/INSTALL.dir

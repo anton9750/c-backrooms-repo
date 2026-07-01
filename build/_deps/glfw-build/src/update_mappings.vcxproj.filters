@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Admin\Downloads\backrooms-poolrooms-maze\backrooms-tile-water-main\build\CMakeFiles\0c84ae8c9a629912606b81592e26c802\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Admin\Downloads\backrooms-poolrooms-maze\backrooms-tile-water-main\build\_deps\glfw-src\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Admin\Downloads\backrooms-poolrooms-maze\backrooms-tile-water-main\build\_deps\glfw-src\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Users\Admin\Downloads\backrooms-poolrooms-maze\backrooms-tile-water-main\build\_deps\glfw-src\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Users\Admin\Downloads\backrooms-poolrooms-maze\backrooms-tile-water-main\build\_deps\glfw-build\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F31AEA76-0251-3455-A850-B02446E00F75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{70EB5749-778B-3647-9EA0-03A841B26C5C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

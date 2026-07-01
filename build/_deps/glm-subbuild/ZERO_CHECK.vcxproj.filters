@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Admin\Downloads\backrooms-poolrooms-maze\backrooms-tile-water-main\build\_deps\glm-subbuild\CMakeFiles\b929111290439d447f424500bff396d9\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F00BB6B5-83E4-3D22-9FD1-1EB52DA29B43}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/ad9fed1c965ec3a41dd6ae03d5de7d22/glfw-populate.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/c8f159b14148a59a4de6389dbaafbccf/glfw-populate-complete.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-build.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-configure.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-download.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-install.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-mkdir.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-patch.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-test.rule
+C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-subbuild/CMakeFiles/bf63e0e8719083c37341190e35b2d793/glfw-populate-update.rule

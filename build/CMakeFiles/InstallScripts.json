@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/cmake_install.cmake",
+		"C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-build/cmake_install.cmake",
+		"C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glfw-build/src/cmake_install.cmake",
+		"C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/Admin/Downloads/backrooms-poolrooms-maze/backrooms-tile-water-main/build/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
